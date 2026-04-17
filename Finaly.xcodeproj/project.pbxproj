@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		34D75C9F2F918820008F9600 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 34D75C7B2F91863F008F9600 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 34D75C822F91863F008F9600;
+			remoteInfo = Finaly;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		34D75C832F91863F008F9600 /* Finaly.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Finaly.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		34D75C9B2F918820008F9600 /* FinalyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinalyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +27,22 @@
 			path = Finaly;
 			sourceTree = "<group>";
 		};
+		34D75C9C2F918820008F9600 /* FinalyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FinalyTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		34D75C802F91863F008F9600 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34D75C982F918820008F9600 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				34D75C852F91863F008F9600 /* Finaly */,
+				34D75C9C2F918820008F9600 /* FinalyTests */,
 				34D75C842F91863F008F9600 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				34D75C832F91863F008F9600 /* Finaly.app */,
+				34D75C9B2F918820008F9600 /* FinalyTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +95,29 @@
 			productReference = 34D75C832F91863F008F9600 /* Finaly.app */;
 			productType = "com.apple.product-type.application";
 		};
+		34D75C9A2F918820008F9600 /* FinalyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 34D75CA32F918820008F9600 /* Build configuration list for PBXNativeTarget "FinalyTests" */;
+			buildPhases = (
+				34D75C972F918820008F9600 /* Sources */,
+				34D75C982F918820008F9600 /* Frameworks */,
+				34D75C992F918820008F9600 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				34D75CA02F918820008F9600 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				34D75C9C2F918820008F9600 /* FinalyTests */,
+			);
+			name = FinalyTests;
+			packageProductDependencies = (
+			);
+			productName = FinalyTests;
+			productReference = 34D75C9B2F918820008F9600 /* FinalyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -82,6 +130,10 @@
 				TargetAttributes = {
 					34D75C822F91863F008F9600 = {
 						CreatedOnToolsVersion = 26.0.1;
+					};
+					34D75C9A2F918820008F9600 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 34D75C822F91863F008F9600;
 					};
 				};
 			};
@@ -100,12 +152,20 @@
 			projectRoot = "";
 			targets = (
 				34D75C822F91863F008F9600 /* Finaly */,
+				34D75C9A2F918820008F9600 /* FinalyTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		34D75C812F91863F008F9600 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34D75C992F918820008F9600 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +182,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		34D75C972F918820008F9600 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		34D75CA02F918820008F9600 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 34D75C822F91863F008F9600 /* Finaly */;
+			targetProxy = 34D75C9F2F918820008F9600 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		34D75C8C2F918640008F9600 /* Debug */ = {
@@ -273,7 +348,7 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -305,8 +380,50 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		34D75CA12F918820008F9600 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TQZQX2A6C2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Simerca.FinalyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Finaly.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Finaly";
+			};
+			name = Debug;
+		};
+		34D75CA22F918820008F9600 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TQZQX2A6C2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Simerca.FinalyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Finaly.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Finaly";
 			};
 			name = Release;
 		};
@@ -327,6 +444,15 @@
 			buildConfigurations = (
 				34D75C8F2F918640008F9600 /* Debug */,
 				34D75C902F918640008F9600 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		34D75CA32F918820008F9600 /* Build configuration list for PBXNativeTarget "FinalyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34D75CA12F918820008F9600 /* Debug */,
+				34D75CA22F918820008F9600 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
